@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deep Web | El Abismo Digital</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <canvas id="particleCanvas"></canvas>
+
+    <header>
+        <nav>
+            <div class="logo">DEEP<span>WEB</span></div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#definicion">Definición</a></li>
+                <li><a href="#niveles">Niveles</a></li>
+                <li><a href="#mitos">Mitos</a></li>
+                <li><a href="#seguridad">Seguridad</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+       <section id="inicio" class="hero">
+    <div class="hero-content">
+        <h1 class="glitch" data-text="EL ABISMO DIGITAL">EL ABISMO DIGITAL</h1>
+        <div class="subtitle-container">
+            <span id="typewriter"></span><span class="cursor">|</span>
+        </div>
+        <a href="#definicion" class="btn-main">Sumergirse</a>
+    </div>
+</section>
+
+<section id="definicion" class="section reveal">
+    <div class="container">
+        <h2 class="title-ghost">EL ECO DE LO INVISIBLE</h2>
+        <p class="description-pro">
+            La <span class="highlight">Deep Web</span> no es solo datos; es el vasto 90% de un océano digital que nunca duerme, oculto bajo el velo de lo convencional. Mientras el mundo navega en la superficie, en las profundidades late el motor de la <span class="highlight">privacidad global</span>, custodiando desde secretos bancarios hasta el refugio de voces silenciadas. Aunque el mito invoca sombras, la realidad es más elegante: es un laberinto de <span class="highlight">Onion Routing</span> donde el anonimato es la única ley y la seguridad digital es el único aliento de vida. No es un lugar para cualquiera, es el abismo donde la información se vuelve eterna.
+        </p>
+        
+    </div>
+</section>
+
+<section id="niveles" class="section reveal">
+    <div class="container">
+        <h2 class="title-ghost">DIMENSIONES OCULTAS</h2>
+        <div class="bubble-container">
+            
+            <div class="bubble-card" onclick="toggleInfo(this)">
+                <div class="card-header">
+                    <i class="fas fa-layer-group"></i>
+                    <h3>Deep Web: El Motor Invisible</h3>
+                    <span class="info-badge"><i class="fas fa-plus"></i></span>
+                </div>
+                <div class="hidden-content">
+                    <div class="content-body">
+                        <p>Representa entre el <strong>90% y 95% de la red global</strong>. No es un lugar de acceso prohibido, sino información que requiere permisos o que no está diseñada para ser pública.</p>
+                        <ul class="info-list">
+                            <li><strong>Bases de Datos Dinámicas:</strong> Información generada en tiempo real (consultas de vuelos, hoteles o clima).</li>
+                            <li><strong>Contenido Protegido:</strong> Tu bandeja de entrada de correo, estados de cuenta bancarios y perfiles privados en redes sociales.</li>
+                            <li><strong>Intranets Corporativas:</strong> Redes internas de empresas, universidades y gobiernos para gestionar datos sensibles.</li>
+                            <li><strong>Repositorios Científicos:</strong> Millones de documentos de investigación que no aparecen en búsquedas estándar por estar bajo suscripción.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bubble-card shadow" onclick="toggleInfo(this)">
+                <div class="card-header">
+                    <i class="fas fa-user-secret"></i>
+                    <h3>Dark Web: El Refugio del Anonimato</h3>
+                    <span class="info-badge"><i class="fas fa-plus"></i></span>
+                </div>
+                <div class="hidden-content">
+                    <div class="content-body">
+                        <p>Es una zona intencionalmente oculta que solo representa el <strong>0.1% de Internet</strong>. Su arquitectura está diseñada para que nadie sepa quién eres ni qué estás viendo.</p>
+                        <ul class="info-list">
+                            <li><strong>Redes Superpuestas:</strong> Utiliza infraestructuras como <strong>Tor, I2P o Freenet</strong> que funcionan sobre el internet normal pero cifradas.</li>
+                            <li><strong>Dominios .onion:</strong> No existen registros de DNS públicos; las direcciones son hashes matemáticos imposibles de rastrear.</li>
+                            <li><strong>Uso Dual:</strong> Es la herramienta principal para el periodismo de investigación en zonas de guerra y para evadir la censura estatal.</li>
+                            <li><strong>Mercados Ocultos:</strong> Espacios de intercambio de bienes y servicios donde la moneda principal es el Bitcoin por su difícil rastreo.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="section reveal content-deep">
+    <div class="container">
+        <h2 class="glitch-text">Ecosistemas Sumergidos</h2>
+        <div class="info-rich-layout">
+            <p class="big-p">Más allá de la superficie, la Deep Web alberga la columna vertebral de la civilización digital. No son solo archivos; es el archivo vivo de la humanidad.</p>
+            <div class="features-grid">
+                <div class="feat-item">
+                    <span>01</span>
+                    <h4>Archivos Académicos</h4>
+                    <p>Millones de investigaciones científicas, tesis doctorales y patentes que nunca verán la luz en un buscador comercial.</p>
+                </div>
+                <div class="feat-item">
+                    <span>02</span>
+                    <h4>Sistemas Gubernamentales</h4>
+                    <p>Registros de propiedad, censos nacionales y protocolos de defensa que mantienen el orden social bajo cifrado militar.</p>
+                </div>
+                <div class="feat-item">
+                    <span>03</span>
+                    <h4>Redes de Whistleblowers</h4>
+                    <p>Buzones de denuncia anónima donde se filtran las verdades que los poderosos intentan ocultar.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="funcionamiento" class="section reveal">
+    <div class="container">
+        <h2 class="glitch-text">Arquitectura del Silencio</h2>
+        <div class="onion-visual">
+            <div class="onion-step" data-step="1">
+                <div class="step-num">Cifrado</div>
+                <p>Tus datos son envueltos en múltiples capas de criptografía, como una cebolla.</p>
+            </div>
+            
+            <div class="onion-step" data-step="2">
+                <div class="step-num">Tránsito</div>
+                <p>El paquete viaja por tres nodos aleatorios: Entrada, Relé y Salida. Nadie conoce el camino completo.</p>
+            </div>
+            <div class="onion-step" data-step="3">
+                <div class="step-num">Anonimato</div>
+                <p>Al llegar al destino, tu IP original ha sido borrada del mapa digital.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="mitos" class="section reveal">
+    <div class="container">
+        <h2 class="glitch-text">Verdades vs Engaños</h2>
+        <div class="myth-container">
+            <div class="myth-card" onclick="revealMyth(this)">
+                <div class="myth-front">¿Es ilegal entrar?</div>
+                <div class="myth-back">
+                    <strong>FALSO.</strong> Tor es un software de código abierto legal. Es el uso lo que puede ser delictivo. En muchos países, es la única forma de libertad de expresión.
+                </div>
+            </div>
+            <div class="myth-card" onclick="revealMyth(this)">
+                <div class="myth-front">¿Solo hay criminales?</div>
+                <div class="myth-back">
+                    <strong>ERROR.</strong> Es el refugio de agentes de inteligencia, periodistas de investigación (como los que revelaron los Panama Papers) y activistas.
+                </div>
+            </div>
+            <div class="myth-card" onclick="revealMyth(this)">
+                <div class="myth-front">¿Te hackean al entrar?</div>
+                <div class="myth-back">
+                    <strong>MITO.</strong> No es un virus autoejecutable. El riesgo real está en la ingeniería social y en descargar archivos sin verificar su hash.
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="seguridad" class="section reveal">
+    <div class="container">
+        <h2 class="glitch-text" data-text="Protocolo de Seguridad">Protocolo de Seguridad</h2>
+        <div class="security-grid">
+            <div class="security-card" data-tilt>
+                <div class="scan-line"></div>
+                <i class="fas fa-mask"></i>
+                <h3>Identidad Nula</h3>
+                <p>Nunca reveles nombres o correos reales. En el abismo, eres solo un número de nodo cifrado.</p>
+            </div>
+            <div class="security-card" data-tilt>
+                <div class="scan-line"></div>
+                <i class="fas fa-shield-alt"></i>
+                <h3>Túnel Cifrado</h3>
+                <p>Usa una VPN de grado militar sobre la red Tor para evitar rastreos de ISP y nodos de salida comprometidos.</p>
+            </div>
+            <div class="security-card" data-tilt>
+                <div class="scan-line"></div>
+                <i class="fas fa-eye-slash"></i>
+                <h3>Ojos Ciegos</h3>
+                <p>Cubre físicamente tu cámara. Los scripts de ejecución remota pueden activarse al abrir dominios .onion.</p>
+            </div>
+            <div class="security-card" data-tilt>
+                <div class="scan-line"></div>
+                <i class="fas fa-file-code"></i>
+                <h3>Higiene de Datos</h3>
+                <p>Elimina metadatos EXIF. Un simple documento puede revelar tu ubicación GPS y el modelo de tu dispositivo.</p>
+            </div>
+            <div class="security-card" data-tilt>
+                <div class="scan-line"></div>
+                <i class="fas fa-memory"></i>
+                <h3>Sistemas Amnésicos</h3>
+                <p>Utiliza sistemas operativos como <strong>Tails</strong> desde una USB. Al apagar la máquina, toda huella se borra de la RAM.</p>
+            </div>
+            <div class="security-card" data-tilt>
+                <div class="scan-line"></div>
+                <i class="fas fa-ban"></i>
+                <h3>Script Lockdown</h3>
+                <p>Desactiva JavaScript en el navegador. Es el vector principal utilizado para desanonimizar usuarios y recolectar huellas digitales.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contacto" class="section reveal">
+    <div class="container">
+        <div class="contact-box">
+            <h2 class="glitch-text">La Caja de Pandora</h2>
+            <p class="subtitle">Transmite tu consulta al servidor central de forma anónima.</p>
+            
+            <form id="contactForm" class="cyber-form">
+                <div class="input-group">
+                    <input type="text" id="name" required>
+                    <label>Alias del Transmisor</label>
+                    <div class="bar"></div>
+                </div>
+                
+                <div class="input-group">
+                    <input type="email" id="email" required>
+                    <label>Frecuencia de Respuesta (Email)</label>
+                    <div class="bar"></div>
+                </div>
+                
+                <div class="input-group">
+                    <textarea id="message" required></textarea>
+                    <label>Mensaje Cifrado</label>
+                    <div class="bar"></div>
+                </div>
+                
+                <button type="submit" class="cyber-btn">
+                    <span class="btn-text">INICIAR TRANSMISIÓN</span>
+                    <span class="btn-glitch"></span>
+                </button>
+            </form>
+            <div id="formStatus" class="status-msg"></div>
+        </div>
+    </div>
+</section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Deep Web Explorer | Educación y Ciberseguridad</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
